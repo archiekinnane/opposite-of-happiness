@@ -736,7 +736,7 @@ a{color:inherit}
   font-size:13px;
 }
 
-/* NEXT BIG IDEA CLUB */
+/* LEAD FEATURES */
 
 .lead-feature-card{
   display:grid;
@@ -1037,10 +1037,15 @@ a{color:inherit}
   padding:14px 8px 2px 0;
 }
 
+/* ALL STANDARD CARD VISUALS USE THE SAME SIZE */
+
 .feature-media{
   position:relative;
   display:flex;
+  flex:0 0 auto;
   width:100%;
+  height:auto;
+  min-height:0;
   overflow:hidden;
   aspect-ratio:16 / 7;
   color:inherit;
@@ -1059,8 +1064,8 @@ a{color:inherit}
 .reboot-media{
   flex-direction:column;
   justify-content:flex-end;
-  min-height:235px;
-  padding:24px;
+  min-height:0;
+  padding:18px;
   color:#fff;
   background:linear-gradient(
     145deg,
@@ -1072,8 +1077,8 @@ a{color:inherit}
 
 .reboot-publication{
   position:absolute;
-  top:22px;
-  left:24px;
+  top:17px;
+  left:18px;
   font-size:11px;
   font-weight:900;
   letter-spacing:.12em;
@@ -1081,29 +1086,29 @@ a{color:inherit}
 }
 
 .reboot-series{
-  margin-bottom:10px;
+  margin-bottom:7px;
   color:#efb7b7;
-  font-size:10px;
+  font-size:9px;
   font-weight:900;
-  letter-spacing:.12em;
+  letter-spacing:.1em;
   text-transform:uppercase;
 }
 
 .reboot-cover-title{
-  max-width:9ch;
+  max-width:10ch;
   font-family:Georgia,"Times New Roman",serif;
-  font-size:clamp(34px,4vw,54px);
+  font-size:clamp(25px,2.5vw,36px);
   font-weight:700;
   line-height:.92;
   letter-spacing:-.04em;
 }
 
 .reboot-media .feature-play{
-  top:28px;
-  right:24px;
+  top:17px;
+  right:18px;
   left:auto;
-  width:50px;
-  height:50px;
+  width:44px;
+  height:44px;
   transform:none;
 }
 
@@ -1113,10 +1118,14 @@ a{color:inherit}
 
 /* FEATURE IMAGES */
 
-.photo-media img{
+.photo-media img,
+.video-media img{
   width:100%;
   height:100%;
   object-fit:cover;
+}
+
+.photo-media img{
   transition:transform .2s ease,opacity .2s ease;
 }
 
@@ -1141,9 +1150,6 @@ a{color:inherit}
 .vogue-label{background:#000}
 
 .video-media img{
-  width:100%;
-  height:100%;
-  object-fit:cover;
   transform:scale(1.2);
   transition:transform .2s ease,opacity .2s ease;
 }
@@ -1888,12 +1894,10 @@ a{color:inherit}
     padding:18px 3px 2px;
   }
 
-  .feature-media{
-    aspect-ratio:16 / 7;
-  }
-
+  .feature-media,
   .reboot-media{
-    min-height:210px;
+    min-height:0;
+    aspect-ratio:16 / 7;
   }
 
   .feature-content h2{
